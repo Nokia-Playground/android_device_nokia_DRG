@@ -32,3 +32,5 @@ TARGET_ENABLE_BLUR := false
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="Dragon_00WW-user 10 QKQ1.190828.002 00WW_4_15T release-keys" \
     DeviceProduct=DRG_sprout
+
+$(call inherit-product, device/nokia/DRG/gms_core.mk)

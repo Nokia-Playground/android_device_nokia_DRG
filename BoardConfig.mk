@@ -19,6 +19,9 @@ DEVICE_PATH := device/nokia/DRG
 # Partitions
 BOARD_SUPER_PARTITION_SYSTEM_DEVICE_SIZE := 2684354560
 BOARD_SUPER_PARTITION_VENDOR_DEVICE_SIZE := 536870912
+ifeq ($(WITH_GMS),core)
+WITHOUT_RESERVED_SIZE := true
+endif
 
 # Inherit from nokia sdm660-common
 -include device/nokia/sdm660-common/BoardConfigCommon.mk
