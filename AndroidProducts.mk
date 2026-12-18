@@ -1,18 +1,19 @@
 #
-# Copyright (C) 2019 The LineageOS Project
-#
-# Licensed under the Apache License, Version 2.0 (the "License");
-# you may not use this file except in compliance with the License.
-# You may obtain a copy of the License at
-#
-#      http://www.apache.org/licenses/LICENSE-2.0
-#
-# Unless required by applicable law or agreed to in writing, software
-# distributed under the License is distributed on an "AS IS" BASIS,
-# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-# See the License for the specific language governing permissions and
-# limitations under the License.
+# SPDX-FileCopyrightText: The LineageOS Project
+# SPDX-FileCopyrightText: The Clover Project
+# SPDX-License-Identifier: Apache-2.0
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/lineage_DRG.mk
+    $(LOCAL_DIR)/clover_DRG.mk
+
+COMMON_LUNCH_CHOICES := \
+    clover_DRG-trunk_staging-user \
+    clover_DRG-trunk_staging-userdebug \
+    clover_DRG-trunk_staging-eng \
+    clover_DRG-cp2a-user \
+    clover_DRG-cp2a-userdebug \
+    clover_DRG-cp2a-eng \
+    clover_DRG-user \
+    clover_DRG-userdebug \
+    clover_DRG-eng

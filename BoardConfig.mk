@@ -23,6 +23,10 @@ BOARD_SUPER_PARTITION_VENDOR_DEVICE_SIZE := 536870912
 # Inherit from nokia sdm660-common
 -include device/nokia/sdm660-common/BoardConfigCommon.mk
 
+# Inherit from Clover
+-include vendor/clover/config/BoardConfigClover.mk
+-include vendor/clover/config/BoardConfigReservedSize.mk
+
 # Architecture
 TARGET_CPU_VARIANT_RUNTIME := cortex-a73
 TARGET_2ND_CPU_VARIANT_RUNTIME := cortex-a73

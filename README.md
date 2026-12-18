@@ -18,4 +18,33 @@ It was released in July 2018.
 
 ![Nokia 6.1 Plus](https://fdn2.gsmarena.com/vv/pics/nokia/nokia-x6-3.jpg)
 
+## Build Instructions (CloverOS)
+
+1. Initialize the CloverOS source tree (shallow clone with `--depth=1`):
+
+```bash
+repo init -u https://github.com/The-Clover-Project/manifest.git -b 17 --git-lfs --depth=1
+```
+
+2. Add the local manifest for Nokia 6.1 Plus (`DRG`):
+
+```bash
+mkdir -p .repo/local_manifests
+curl -fsSL https://raw.githubusercontent.com/Nokia-Playground/android_device_nokia_DRG/Clover-4.x/drg.xml -o .repo/local_manifests/drg.xml
+```
+
+3. Sync the CloverOS source along with the device, common, kernel, and vendor repositories:
+
+```bash
+repo sync -c --force-sync --optimized-fetch --no-tags --no-clone-bundle --prune -j$(nproc --all)
+```
+
+4. Set up the build environment, select the target, and start the build:
+
+```bash
+source build/envsetup.sh
+lunch clover_DRG-cp2a-userdebug
+m clover
+```
+
 **Copyright 2020 - The LineageOS Project**

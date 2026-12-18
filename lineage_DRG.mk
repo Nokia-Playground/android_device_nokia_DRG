@@ -16,3 +16,11 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="Dragon_00WW-user 10 QKQ1.190828.002 00WW_4_15T release-keys" \
     BuildFingerprint=Nokia/Dragon_00WW/DRG_sprout:10/QKQ1.190828.002/00WW_4_15T:user/release-keys \
     DeviceProduct=DRG_sprout
+
+# Debloat non-essential packages
+PRODUCT_PACKAGES_REMOVE += \
+    LiveWallpapersPicker \
+    BookmarkProvider \
+    DeviceAsWebcam \
+    PhotoTable \
+    BasicDreams
