@@ -2,7 +2,7 @@
   "Nodes": [
     {
       "Name": "CPULittleClusterMaxFreq",
-      "Path": "/sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu4/cpufreq/scaling_max_freq"],
       "Values": [
         "1612800",
         "1536000",
@@ -16,7 +16,7 @@
     },
     {
       "Name": "CPULittleClusterMinFreq",
-      "Path": "/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu4/cpufreq/scaling_min_freq"],
       "Values": [
         "1612800",
         "1536000",
@@ -29,7 +29,7 @@
     },
     {
       "Name": "CPUBigClusterMaxFreq",
-      "Path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu0/cpufreq/scaling_max_freq"],
       "Values": [
         "1804800",
         "1747200",
@@ -41,7 +41,7 @@
     },
     {
       "Name": "CPUBigClusterMinFreq",
-      "Path": "/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq",
+      "Paths": ["/sys/devices/system/cpu/cpu0/cpufreq/scaling_min_freq"],
       "Values": [
         "1804800",
         "1747200",
@@ -52,7 +52,7 @@
     },
     {
       "Name": "GPUMaxFreq",
-      "Path": "/sys/class/kgsl/kgsl-3d0/devfreq/max_freq",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/devfreq/max_freq"],
       "Values": [
         "430000000",
         "370000000",
@@ -64,18 +64,19 @@
     },
     {
       "Name": "GPUMinFreq",
-      "Path": "/sys/class/kgsl/kgsl-3d0/devfreq/min_freq",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/devfreq/min_freq"],
       "Values": [
         "430000000",
         "370000000",
         "266000000",
         "160000000"
       ],
+      "DefaultIndex": 2,
       "ResetOnInit": true
     },
     {
       "Name": "GPUBusMaxFreq",
-      "Path": "/sys/class/devfreq/soc:qcom,gpubw/max_freq",
+      "Paths": ["/sys/class/devfreq/soc:qcom,gpubw/max_freq"],
       "Values": [
         "6881",
         "5931",
@@ -97,7 +98,7 @@
     },
     {
       "Name": "GPUBusMinFreq",
-      "Path": "/sys/class/devfreq/soc:qcom,gpubw/min_freq",
+      "Paths": ["/sys/class/devfreq/soc:qcom,gpubw/min_freq"],
       "Values": [
         "6881",
         "5931",
@@ -114,11 +115,12 @@
         "381",
         "0"
       ],
+      "DefaultIndex": 13,
       "ResetOnInit": true
     },
     {
       "Name": "GPUForceRailOn",
-      "Path": "/sys/class/kgsl/kgsl-3d0/force_rail_on",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/force_rail_on"],
       "Values": [
         "1",
         "0"
@@ -127,7 +129,7 @@
     },
     {
       "Name": "GPUForceClkOn",
-      "Path": "/sys/class/kgsl/kgsl-3d0/force_clk_on",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/force_clk_on"],
       "Values": [
         "1",
         "0"
@@ -136,7 +138,7 @@
     },
     {
       "Name": "GPUIdleTimer",
-      "Path": "/sys/class/kgsl/kgsl-3d0/idle_timer",
+      "Paths": ["/sys/class/kgsl/kgsl-3d0/idle_timer"],
       "Values": [
         "10000",
         "80"
@@ -145,18 +147,30 @@
     },
     {
       "Name": "TASchedtuneBoost",
-      "Path": "/dev/stune/top-app/schedtune.boost",
+      "Paths": ["/dev/stune/top-app/schedtune.boost"],
       "Values": [
         "10",
         "5",
         "1",
         "0"
       ],
+      "DefaultIndex": 2,
+      "ResetOnInit": true
+    },
+    {
+      "Name": "ForegroundSchedtuneBoost",
+      "Paths": ["/dev/stune/foreground/schedtune.boost"],
+      "Values": [
+        "5",
+        "1",
+        "0"
+      ],
+      "DefaultIndex": 2,
       "ResetOnInit": true
     },
     {
       "Name": "CPUBWMaxFreq",
-      "Path": "/sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/max_freq",
+      "Paths": ["/sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/max_freq"],
       "Values": [
         "6881",
         "5931",
@@ -177,7 +191,7 @@
     },
     {
       "Name": "CPUBWMinFreq",
-      "Path": "/sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/min_freq",
+      "Paths": ["/sys/class/devfreq/soc:qcom,cpu-cpu-ddr-bw/min_freq"],
       "Values": [
         "6881",
         "5931",
@@ -193,11 +207,12 @@
         "572",
         "381"
       ],
+      "DefaultIndex": 12,
       "ResetOnInit": true
     },
     {
       "Name": "PowerHALMainState",
-      "Path": "vendor.powerhal.state",
+      "Paths": ["vendor.powerhal.state"],
       "Values": [
         "SUSTAINED_PERFORMANCE",
         ""
@@ -206,7 +221,7 @@
     },
     {
       "Name": "PowerHALRenderingState",
-      "Path": "vendor.powerhal.rendering",
+      "Paths": ["vendor.powerhal.rendering"],
       "Values": [
         "EXPENSIVE_RENDERING",
         ""
@@ -215,7 +230,7 @@
     },
     {
       "Name": "DoubleTapToWakeEnable",
-      "Path": "/proc/AllHWList/tp_double_tap",
+      "Paths": ["/proc/AllHWList/tp_double_tap"],
       "Values": [
           "0",
           "1"
@@ -282,7 +297,7 @@
       "PowerHint": "INTERACTION",
       "Node": "CPULittleClusterMaxFreq",
       "Duration": 1000,
-      "Value": "1536000"
+      "Value": "1612800"
     },
     {
       "PowerHint": "INTERACTION",
@@ -293,6 +308,12 @@
     {
       "PowerHint": "INTERACTION",
       "Node": "TASchedtuneBoost",
+      "Duration": 1000,
+      "Value": "10"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "ForegroundSchedtuneBoost",
       "Duration": 1000,
       "Value": "5"
     },
@@ -307,6 +328,18 @@
       "Node": "GPUMinFreq",
       "Duration": 1000,
       "Value": "370000000"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "GPUBusMinFreq",
+      "Duration": 1000,
+      "Value": "2086"
+    },
+    {
+      "PowerHint": "INTERACTION",
+      "Node": "GPUIdleTimer",
+      "Duration": 1000,
+      "Value": "10000"
     },
     {
       "PowerHint": "LAUNCH",
@@ -337,6 +370,12 @@
       "Node": "TASchedtuneBoost",
       "Duration": 3000,
       "Value": "10"
+    },
+    {
+      "PowerHint": "LAUNCH",
+      "Node": "ForegroundSchedtuneBoost",
+      "Duration": 3000,
+      "Value": "5"
     },
     {
       "PowerHint": "LAUNCH",
